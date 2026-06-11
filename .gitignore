@@ -1,0 +1,11 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.env
+.venv/
+__pycache__/
+*.pyc
+token.json
+/Users/kelvinkadja/Desktop/Schwab-Trading-Bot/auth/token.json
+auth/token.json
+*.json
+/Users/kelvinkadja/Desktop/Schwab-Trading-Bot/research
+research
